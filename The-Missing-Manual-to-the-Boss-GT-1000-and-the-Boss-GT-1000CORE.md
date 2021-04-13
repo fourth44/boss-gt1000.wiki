@@ -8,7 +8,7 @@ I will refer to both devices as the GTK (K=1000), or sometimes as 'full GTK' vs 
 
 # The Roland Philosophy
 
-It is apparent that Roland (of which Boss is a brand) is a technicians company with a long history of highly technical products. As a result, you might as well think of the GTK as a foot-operated Roland synthesizer, minus the keyboard. Or as a non-rack-mounted studio DSP sound processor. The GTK shares a lot of DNA with all their other products. These are highly programmable and configurable machines, with low power consumption, a fast boot time, low latency signal processing (also over USB) and fast patch switching (seamless with delay carry-over in the right circumstances). These are special purpose embedded devices (with special purpose embedded operating systems) operating in the studio of a technically skilled musician(*).
+It is apparent that Roland (of which Boss is a brand) is a technicians company with a long history of highly technical products. As a result, you might as well think of the GTK as a foot-operated Roland synthesizer, minus the keyboard. Or as a non-rack-mounted studio DSP sound processor. The GTK shares a lot of DNA with all their other products. These are highly programmable and configurable machines, with low power consumption, a fast boot time, low latency signal processing (also over USB) and fast patch switching (seamless with delay carry-over in the right circumstances). These are special purpose embedded devices (with special purpose embedded operating systems) operating in the studios of technically skilled musicians(*).
 
 (* Even if the studio consists of just of a single GTK in the bedroom. Technical skill will follow automatically by using the product).
 
