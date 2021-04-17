@@ -1,13 +1,3 @@
-Welcome to the Missing Manual for the Boss GT-1000 and the GT-1000CORE!
-
-If you need an introduction to these guitar effect processors, go check them out [here](https://www.boss.info/global/products/gt-1000/) and [here](https://www.boss.info/global/products/gt-1000core/).
-
-Disclaimer: Yes, the title is a bit pretentious. Anything I present here probably isn't missing from the manual(s), yet I try to present some buried and under-explained gems in more clarity and detail. My focus will be mainly on the technical side such as the (im)possibilities of controlling the device with MIDI and pointing out some settings and operation modes that are hard to discover by reading the manual alone. I only own the GT-1000CORE.
-
-I will refer to both devices as the 'GTK' (K=1000), or sometimes as 'full GTK' vs 'Core'.
-
-# The Roland Philosophy
-
 It is apparent that Roland (of which Boss is a brand) is a technician's company with a long history of highly technical products. As a result, you might as well think of the GTK as a foot-operated Roland synthesizer, minus the keyboard. Or as a non-rack-mounted studio DSP sound processor. The GTK shares a lot of DNA with all their other products. These are highly programmable and configurable machines, with low power consumption, a fast boot time, low latency signal processing (also over USB) and fast patch switching (seamless with delay carry-over in the right circumstances). These are special purpose embedded devices (with special purpose embedded operating systems) operating in the studios of technically skilled musicians(*).
 
 (* Even if the studio consists of just of a single GTK in the bedroom. Technical skill is luckily also a quite subjective).
