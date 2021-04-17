@@ -1,1 +1,1 @@
-Welcome to the boss-gt1000 wiki!
+Welcome to the Boss GT1000 wiki!
